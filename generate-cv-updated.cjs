@@ -7,7 +7,7 @@ doc.pipe(fs.createWriteStream('public/Abbas_Dawood_Resume.pdf'));
 doc.fontSize(20).font('Helvetica-Bold').text('ABBAS DAWOOD', { align: 'center' });
 doc.fontSize(11).font('Helvetica').text('Aspiring Commercial Pilot | Student Leader | Technology Enthusiast', { align: 'center' });
 doc.moveDown(0.2);
-doc.fontSize(9).text('Udaipur, Rajasthan | +91 90243 28122 | abbassaifee43@gmail.com | LinkedIn', { align: 'center' });
+doc.fontSize(9).text('Udaipur, Rajasthan | +91 90243 28122 | abbasdawood030418@gmail.com | LinkedIn', { align: 'center' });
 doc.moveDown(2);
 
 // Section: Profile

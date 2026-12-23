@@ -32,7 +32,7 @@ try {
   console.error("[Server] Firestore initialization warning:", e);
 }
 
-const OWNER_EMAIL = process.env.OWNER_EMAIL || 'abbassaifee43@gmail.com';
+const OWNER_EMAIL = process.env.OWNER_EMAIL || 'abbasdawood030418@gmail.com';
 const SENDER_EMAIL = process.env.SENDER_EMAIL || 'contact.abbasdawood@gmail.com';
 const SENDER_NAME = process.env.SENDER_NAME || 'Abbas Dawood';
 const OWNER_PHONE = process.env.OWNER_PHONE || '+91 90243 28122';

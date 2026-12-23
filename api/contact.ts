@@ -72,7 +72,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const SMTP_SECURE = process.env.SMTP_SECURE === "true" || SMTP_PORT === 465;
     const SMTP_USER = process.env.SMTP_USERNAME || process.env.SMTP_USER || process.env.GMAIL_USER;
     const SMTP_PASS = process.env.SMTP_PASSWORD || process.env.SMTP_PASS || process.env.GMAIL_APP_PASSWORD;
-    const CONTACT_TO_EMAIL = process.env.OWNER_EMAIL || process.env.CONTACT_TO_EMAIL || "abbassaifee43@gmail.com";
+    const CONTACT_TO_EMAIL = process.env.OWNER_EMAIL || process.env.CONTACT_TO_EMAIL || "abbasdawood030418@gmail.com";
     const CONTACT_FROM_EMAIL = process.env.SENDER_EMAIL || process.env.CONTACT_FROM_EMAIL || SMTP_USER || "contact.abbasdawood@gmail.com";
     const CONTACT_FROM_NAME = process.env.SENDER_NAME || process.env.CONTACT_FROM_NAME || "Abbas Dawood";
 

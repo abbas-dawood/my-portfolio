@@ -79,9 +79,9 @@ const targetDirectContact = `              <div className="mt-8">
 const replacementDirectContact = `              <div className="mt-8">
                 <p className="font-mono text-[10px] text-gray-500 uppercase tracking-widest mb-4">Direct Contact</p>
                 <div className="flex flex-col gap-3 mb-8">
-                  <a href="mailto:abbassaifee43@gmail.com" className="flex items-center gap-4 p-3 border border-cyan-900/30 bg-cyan-950/5 hover:bg-cyan-950/20 transition-colors rounded-sm group">
+                  <a href="mailto:abbasdawood030418@gmail.com" className="flex items-center gap-4 p-3 border border-cyan-900/30 bg-cyan-950/5 hover:bg-cyan-950/20 transition-colors rounded-sm group">
                     <Mail className="w-4 h-4 text-gray-400 group-hover:text-cyan-400" />
-                    <span className="font-sans text-sm text-gray-300 group-hover:text-white transition-colors">abbassaifee43@gmail.com</span>
+                    <span className="font-sans text-sm text-gray-300 group-hover:text-white transition-colors">abbasdawood030418@gmail.com</span>
                   </a>
                   <a href="tel:+919024328122" className="flex items-center gap-4 p-3 border border-cyan-900/30 bg-cyan-950/5 hover:bg-cyan-950/20 transition-colors rounded-sm group">
                     <span className="w-4 h-4 flex items-center justify-center text-gray-400 group-hover:text-cyan-400 font-mono text-xs">#</span>
