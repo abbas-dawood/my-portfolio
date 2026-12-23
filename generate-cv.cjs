@@ -8,7 +8,7 @@ doc.pipe(fs.createWriteStream('public/Abbas_Dawood_Resume.pdf'));
 doc.fontSize(24).font('Helvetica-Bold').text('ABBAS DAWOOD', { align: 'center' });
 doc.fontSize(12).font('Helvetica').text('Aspiring Commercial Pilot | Tech & Digital Enthusiast', { align: 'center' });
 doc.moveDown(0.5);
-doc.fontSize(10).text('Udaipur, Rajasthan, India | +91 90243 28122 | abbasdawood030418@gmail.com', { align: 'center' });
+doc.fontSize(10).text('Udaipur, Rajasthan, India | +91 90243 28122 | contact.abbasdawood@gmail.com', { align: 'center' });
 doc.moveDown(2);
 
 // Section: Profile
